@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+/* utilidades mínimas propias */
+:root { color-scheme: light; }
+html, body, #root { height: 100%; }
